@@ -1,0 +1,2016 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Bubuuu 🎀</title>
+
+<style>
+
+/* ================================
+   GENERAL
+================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+body {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    color: #654754;
+    background: #fff3f7;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.screen {
+    min-height: 100vh;
+    width: 100%;
+    padding: 35px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+h1,
+h2 {
+    font-family: Georgia, serif;
+}
+
+h1 {
+    color: #c66d8e;
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    margin: 12px;
+}
+
+h2 {
+    color: #a95d7c;
+    font-size: clamp(2rem, 6vw, 3.5rem);
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+button {
+    border: none;
+    background: #d884a3;
+    color: white;
+    padding: 15px 32px;
+    border-radius: 50px;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 25px;
+    box-shadow: 0 6px 0 #b76586;
+    transition: .25s;
+    font-family: inherit;
+}
+
+button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 0 #b76586;
+}
+
+button:active {
+    transform: translateY(3px);
+    box-shadow: 0 3px 0 #b76586;
+}
+
+
+/* ================================
+   DECORATIONS
+================================ */
+
+.swirl {
+    position: absolute;
+    font-size: 85px;
+    color: #d69ab0;
+    opacity: .55;
+    pointer-events: none;
+}
+
+.swirl1 {
+    top: 4%;
+    left: 3%;
+    transform: rotate(-15deg);
+}
+
+.swirl2 {
+    bottom: 4%;
+    right: 3%;
+    transform: rotate(15deg);
+}
+
+.sparkles {
+    font-size: 28px;
+    color: #d887a3;
+    letter-spacing: 15px;
+}
+
+.argyle {
+    position: absolute;
+    width: 170px;
+    height: 170px;
+    opacity: .22;
+    background:
+        linear-gradient(
+            45deg,
+            transparent 40%,
+            #d989a4 41%,
+            #d989a4 59%,
+            transparent 60%
+        ),
+        linear-gradient(
+            -45deg,
+            transparent 40%,
+            #f2c5d2 41%,
+            #f2c5d2 59%,
+            transparent 60%
+        );
+    background-size: 45px 45px;
+    pointer-events: none;
+}
+
+.argyle1 {
+    left: -65px;
+    top: 20%;
+}
+
+.argyle2 {
+    right: -65px;
+    bottom: 20%;
+}
+
+.animal {
+    position: absolute;
+    width: 150px;
+    height: 100px;
+    border-radius: 30px;
+    opacity: .3;
+    background-color: #efd2a5;
+    background-image:
+        radial-gradient(
+            ellipse,
+            #765361 0 15%,
+            transparent 17%
+        );
+    background-size: 35px 30px;
+    pointer-events: none;
+}
+
+.animal1 {
+    left: -35px;
+    top: 42%;
+    transform: rotate(-10deg);
+}
+
+.animal2 {
+    right: -35px;
+    top: 25%;
+    transform: rotate(10deg);
+}
+
+
+/* ================================
+   SCRATCH SCREEN
+================================ */
+
+#scratchScreen {
+
+    background:
+        repeating-linear-gradient(
+            45deg,
+            #fff4f7,
+            #fff4f7 15px,
+            #ffe5ed 15px,
+            #ffe5ed 30px
+        );
+}
+
+.scratchCard {
+
+    width: min(90vw, 560px);
+
+    padding: 38px;
+
+    background: #fffdf8;
+
+    border: 3px solid #dfa1b6;
+
+    border-radius: 35px;
+
+    box-shadow:
+        12px 12px 0 #e5bdca,
+        0 25px 50px rgba(80,40,60,.15);
+
+    animation: cardFloat 3s ease-in-out infinite;
+}
+
+@keyframes cardFloat {
+
+    0%,
+    100% {
+        transform:
+            rotate(-2deg)
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            rotate(2deg)
+            translateY(-8px);
+    }
+
+}
+
+.scratchCard::before {
+
+    content: "♡ ୨୧ ♡";
+
+    display: block;
+
+    color: #d88ba5;
+
+    font-size: 20px;
+
+    letter-spacing: 12px;
+
+    margin-bottom: 10px;
+}
+
+.scratchCard::after {
+
+    content: "✦ ✧ ✦ ✧ ✦";
+
+    display: block;
+
+    color: #e1a1b7;
+
+    font-size: 15px;
+
+    letter-spacing: 8px;
+
+    margin-top: 20px;
+}
+
+.bow {
+
+    font-size: 75px;
+
+    display: inline-block;
+
+    animation: bowWiggle 1.8s ease-in-out infinite;
+}
+
+@keyframes bowWiggle {
+
+    0%,
+    100% {
+        transform:
+            rotate(-8deg)
+            scale(1);
+    }
+
+    50% {
+        transform:
+            rotate(8deg)
+            scale(1.12);
+    }
+
+}
+
+.scratchCard .sparkles {
+
+    animation: sparkleFloat 2s ease-in-out infinite;
+}
+
+@keyframes sparkleFloat {
+
+    0%,
+    100% {
+        opacity: .5;
+        transform: translateY(0);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateY(-6px);
+    }
+
+}
+
+.secret-text {
+
+    color: #a86680;
+
+    font-family: Georgia, serif;
+
+    font-style: italic;
+
+}
+
+.scratch-instruction {
+
+    color: #c56d8e;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    animation:
+        instructionPulse 1.5s infinite;
+}
+
+@keyframes instructionPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: .7;
+    }
+
+    50% {
+        transform: scale(1.08);
+        opacity: 1;
+    }
+
+}
+
+.scratchArea {
+
+    width: 100%;
+
+    height: 200px;
+
+    position: relative;
+
+    margin-top: 25px;
+
+    overflow: hidden;
+
+    border-radius: 22px;
+
+    box-shadow:
+        inset 0 0 0 3px #efc4d1;
+}
+
+.scratchMessage {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            #ffe8f0 0 5px,
+            transparent 6px
+        ),
+        #fff0f5;
+
+    color: #c56788;
+
+    font-family: Georgia, serif;
+
+    font-size: 24px;
+
+    font-weight: bold;
+}
+
+#scratchCanvas {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    cursor: pointer;
+}
+
+
+/* ================================
+   BIRTHDAY SCREEN
+================================ */
+
+#birthdayScreen {
+
+    background:
+        repeating-linear-gradient(
+            -45deg,
+            #fff7fa,
+            #fff7fa 18px,
+            #ffe8ef 18px,
+            #ffe8ef 36px
+        );
+}
+
+#birthdayScreen h1 {
+
+    animation:
+        birthdayPop 1s ease forwards;
+}
+
+@keyframes birthdayPop {
+
+    from {
+        opacity: 0;
+        transform: scale(.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+
+/* ================================
+   CAKE
+================================ */
+
+#cakeScreen {
+
+    background:
+        radial-gradient(
+            circle at top,
+            #fffdfb,
+            #ffeef4
+        );
+}
+
+.cake {
+
+    position: relative;
+
+    width: 330px;
+
+    height: 320px;
+
+    margin: 20px;
+}
+
+.cakeLayer {
+
+    position: absolute;
+
+    left: 50%;
+
+    transform:
+        translateX(-50%);
+
+    border-radius: 25px;
+}
+
+.bottomCake {
+
+    width: 300px;
+
+    height: 90px;
+
+    bottom: 20px;
+
+    background: #dd86a2;
+
+}
+
+.middleCake {
+
+    width: 260px;
+
+    height: 75px;
+
+    bottom: 90px;
+
+    background: #ffc7d8;
+
+}
+
+.topCake {
+
+    width: 220px;
+
+    height: 65px;
+
+    bottom: 150px;
+
+    background: #fff0f5;
+
+}
+
+.candle {
+
+    position: absolute;
+
+    bottom: 210px;
+
+    width: 18px;
+
+    height: 65px;
+
+    background: #d986a1;
+
+    border-radius: 10px;
+
+    z-index: 3;
+
+}
+
+.candle1 {
+    left: 105px;
+}
+
+.candle2 {
+    left: 156px;
+}
+
+.candle3 {
+    left: 207px;
+}
+
+.flame {
+
+    position: absolute;
+
+    width: 22px;
+
+    height: 32px;
+
+    top: -28px;
+
+    background: #ffb347;
+
+    border-radius:
+        50% 50% 50% 0;
+
+    transform:
+        rotate(-45deg);
+
+    animation:
+        flame .6s infinite alternate;
+}
+
+@keyframes flame {
+
+    from {
+        transform:
+            rotate(-45deg)
+            scale(1);
+    }
+
+    to {
+        transform:
+            rotate(-45deg)
+            scale(1.15);
+    }
+
+}
+
+
+/* ================================
+   MEMORIES
+================================ */
+
+#memoryScreen {
+
+    background:
+        #fff4f7;
+}
+
+.photoButtons {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    margin: 20px;
+}
+
+.photoButtons label {
+
+    background: white;
+
+    border: 2px dashed #d887a4;
+
+    padding: 11px 18px;
+
+    border-radius: 20px;
+
+    color: #b66784;
+
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+.photoButtons label:hover {
+
+    transform:
+        translateY(-3px)
+        rotate(-2deg);
+
+    background: #fff8fa;
+}
+
+.photoButtons input {
+
+    display: none;
+}
+
+.polaroidWall {
+
+    width: min(1100px, 95vw);
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 45px;
+
+    margin-top: 25px;
+}
+
+.polaroid {
+
+    width: 215px;
+
+    padding:
+        12px
+        12px
+        35px;
+
+    background: white;
+
+    box-shadow:
+        6px 12px 20px rgba(70,40,50,.2);
+
+    transition: .3s;
+
+    position: relative;
+}
+
+.polaroid:hover {
+
+    transform:
+        rotate(0deg)
+        scale(1.1);
+
+    z-index: 5;
+}
+
+.polaroid img {
+
+    width: 100%;
+
+    height: 190px;
+
+    object-fit: cover;
+
+    display: block;
+
+    background: #ffe2eb;
+}
+
+.polaroid p {
+
+    color: #aa617d;
+
+    font-family: Georgia, serif;
+
+}
+
+.p1 {
+    transform: rotate(-7deg);
+}
+
+.p2 {
+    transform: rotate(5deg);
+}
+
+.p3 {
+    transform: rotate(-4deg);
+}
+
+.p4 {
+    transform: rotate(8deg);
+}
+
+.polaroid::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 65px;
+
+    height: 20px;
+
+    background: #f1c7d3;
+
+    top: -10px;
+
+    left: 50%;
+
+    transform:
+        translateX(-50%)
+        rotate(-4deg);
+}
+
+
+/* ================================
+   LETTER
+================================ */
+
+#letterScreen {
+
+    background:
+        #fff0f4;
+}
+
+.letter {
+
+    width: min(90vw, 700px);
+
+    background: #fffdf5;
+
+    padding: 45px;
+
+    border: 3px dashed #d79aae;
+
+    box-shadow:
+        12px 12px 0 #e7c1cd;
+
+    text-align: left;
+
+    line-height: 1.8;
+
+    transform: rotate(-1deg);
+
+    animation:
+        letterAppear .8s ease;
+}
+
+@keyframes letterAppear {
+
+    from {
+        opacity: 0;
+        transform:
+            rotate(-5deg)
+            translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform:
+            rotate(-1deg)
+            translateY(0);
+    }
+
+}
+
+.letter h2 {
+
+    text-align: center;
+
+}
+
+
+/* ================================
+   FINAL GIFT
+================================ */
+
+#finalScreen {
+
+    background:
+        radial-gradient(
+            circle,
+            #fff8fa,
+            #ffe5ed
+        );
+}
+
+.gift {
+
+    font-size: 140px;
+
+    cursor: pointer;
+
+    animation:
+        giftBounce 1s infinite alternate;
+}
+
+@keyframes giftBounce {
+
+    from {
+        transform:
+            translateY(0)
+            rotate(-4deg);
+    }
+
+    to {
+        transform:
+            translateY(-20px)
+            rotate(4deg);
+    }
+}
+
+.gift.opened {
+
+    animation:
+        giftOpen .5s ease;
+}
+
+@keyframes giftOpen {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.4) rotate(10deg);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+.finalMessage {
+
+    max-width: 650px;
+
+    font-size: 23px;
+
+    line-height: 1.8;
+
+    animation:
+        finalAppear 1s ease;
+}
+
+@keyframes finalAppear {
+
+    from {
+        opacity: 0;
+        transform:
+            translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform:
+            translateY(0);
+    }
+
+}
+
+
+/* ================================
+   CONFETTI
+================================ */
+
+.confetti {
+
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 20;
+
+}
+
+.confettiPiece {
+
+    position: absolute;
+
+    top: -30px;
+
+    font-size: 22px;
+
+    animation:
+        confettiFall 3s linear forwards;
+}
+
+@keyframes confettiFall {
+
+    to {
+
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+
+    }
+
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media(max-width:600px) {
+
+    .scratchCard {
+        padding: 25px;
+    }
+
+    .scratchArea {
+        height: 175px;
+    }
+
+    .polaroid {
+        width: 180px;
+    }
+
+    .polaroid img {
+        height: 160px;
+    }
+
+    .letter {
+        padding: 28px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =================================
+     SCRATCH SCREEN
+================================= -->
+
+<section
+    id="scratchScreen"
+    class="screen"
+>
+
+    <div class="swirl swirl1">〰️</div>
+
+    <div class="swirl swirl2">〰️</div>
+
+    <div class="argyle argyle1"></div>
+
+    <div class="argyle argyle2"></div>
+
+
+    <div class="scratchCard">
+
+        <div class="sparkles">
+            ✦ ✧ ✦
+        </div>
+
+        <div class="bow">
+            🎀
+        </div>
+
+        <h1>
+            For Bubuuu
+        </h1>
+
+        <p class="secret-text">
+            ୨୧ someone left you a little surprise... ୨୧
+        </p>
+
+
+        <div
+            class="scratchArea"
+            id="scratchArea"
+        >
+
+            <div class="scratchMessage">
+
+                🎀 HAPPY BIRTHDAY BUBUUU 🎀
+
+            </div>
+
+            <canvas
+                id="scratchCanvas"
+            ></canvas>
+
+        </div>
+
+
+        <p class="scratch-instruction">
+            🎀 SCRATCH TO OPEN 🎀
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================
+     BIRTHDAY SCREEN
+================================= -->
+
+<section
+    id="birthdayScreen"
+    class="screen hidden"
+>
+
+    <div class="argyle argyle1"></div>
+
+    <div class="argyle argyle2"></div>
+
+    <div class="animal animal1"></div>
+
+    <div class="animal animal2"></div>
+
+
+    <div class="bow">
+        🎀
+    </div>
+
+    <div class="sparkles">
+        ✦ ✧ ✦ ✧ ✦
+    </div>
+
+
+    <h1>
+        HAPPY BIRTHDAY
+    </h1>
+
+    <h2>
+        Bubuuu ♡
+    </h2>
+
+    <p>
+        You found your first surprise...
+    </p>
+
+    <p>
+        but we're only getting started 🎀
+    </p>
+
+
+    <button onclick="showCake()">
+        ✨ Continue ✨
+    </button>
+
+</section>
+
+
+
+<!-- =================================
+     CAKE SCREEN
+================================= -->
+
+<section
+    id="cakeScreen"
+    class="screen hidden"
+>
+
+    <div class="swirl swirl1">
+        〰️
+    </div>
+
+    <div class="swirl swirl2">
+        〰️
+    </div>
+
+
+    <h1>
+        Make a wish, Bubuuu 🕯️
+    </h1>
+
+    <p>
+        Close your eyes and make a wish...
+    </p>
+
+
+    <div class="cake">
+
+        <div class="candle candle1">
+            <div class="flame"></div>
+        </div>
+
+        <div class="candle candle2">
+            <div class="flame"></div>
+        </div>
+
+        <div class="candle candle3">
+            <div class="flame"></div>
+        </div>
+
+        <div class="cakeLayer topCake"></div>
+
+        <div class="cakeLayer middleCake"></div>
+
+        <div class="cakeLayer bottomCake"></div>
+
+    </div>
+
+
+    <button onclick="blowCandles()">
+        💨 Blow the candles
+    </button>
+
+</section>
+
+
+
+<!-- =================================
+     MEMORY SCREEN
+================================= -->
+
+<section
+    id="memoryScreen"
+    class="screen hidden"
+>
+
+    <div class="animal animal1"></div>
+
+    <div class="animal animal2"></div>
+
+    <div class="argyle argyle1"></div>
+
+    <div class="argyle argyle2"></div>
+
+
+    <h1>
+        Our little memories 📸
+    </h1>
+
+    <p>
+        Choose four pictures for Bubuuu ♡
+    </p>
+
+
+    <div class="photoButtons">
+
+        <label>
+
+            📸 Photo 1
+
+            <input
+                type="file"
+                accept="image/*"
+                onchange="savePhoto(event, 'photo1')"
+            >
+
+        </label>
+
+
+        <label>
+
+            📸 Photo 2
+
+            <input
+                type="file"
+                accept="image/*"
+                onchange="savePhoto(event, 'photo2')"
+            >
+
+        </label>
+
+
+        <label>
+
+            📸 Photo 3
+
+            <input
+                type="file"
+                accept="image/*"
+                onchange="savePhoto(event, 'photo3')"
+            >
+
+        </label>
+
+
+        <label>
+
+            📸 Photo 4
+
+            <input
+                type="file"
+                accept="image/*"
+                onchange="savePhoto(event, 'photo4')"
+            >
+
+        </label>
+
+    </div>
+
+
+    <div class="polaroidWall">
+
+
+        <div class="polaroid p1">
+
+            <img
+                id="photo1"
+                alt="Bubuuu memory"
+            >
+
+            <p>
+                Bubuuu ♡
+            </p>
+
+        </div>
+
+
+        <div class="polaroid p2">
+
+            <img
+                id="photo2"
+                alt="Bubuuu memory"
+            >
+
+            <p>
+                hehe us 🎀
+            </p>
+
+        </div>
+
+
+        <div class="polaroid p3">
+
+            <img
+                id="photo3"
+                alt="Bubuuu memory"
+            >
+
+            <p>
+                favorite memory ✨
+            </p>
+
+        </div>
+
+
+        <div class="polaroid p4">
+
+            <img
+                id="photo4"
+                alt="Bubuuu memory"
+            >
+
+            <p>
+                forever ♡
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+    <button onclick="showLetter()">
+        💌 One more thing...
+    </button>
+
+</section>
+
+
+
+<!-- =================================
+     LETTER SCREEN
+================================= -->
+
+<section
+    id="letterScreen"
+    class="screen hidden"
+>
+
+    <div class="swirl swirl1">
+        〰️
+    </div>
+
+    <div class="swirl swirl2">
+        〰️
+    </div>
+
+
+    <div class="letter">
+
+        <h2>
+            Dear Bubuuu ♡
+        </h2>
+
+
+        <p>
+            Happy birthday to one of the most
+            special people in my life.
+        </p>
+
+
+        <p>
+            Thank you for all the laughs,
+            random conversations, silly moments,
+            and memories that make our friendship
+            so special.
+        </p>
+
+
+        <p>
+            I hope this new year brings you
+            happiness, beautiful memories,
+            exciting adventures and everything
+            you deserve.
+        </p>
+
+
+        <p>
+            I'm so grateful that I get to call
+            you my best friend.
+        </p>
+
+
+        <p>
+            Never forget how loved and appreciated
+            you are. 🎀
+        </p>
+
+
+        <p style="text-align:center">
+            Happy birthday Bubuuu! 🌸✨
+        </p>
+
+    </div>
+
+
+    <button onclick="showFinal()">
+        🎁 There's one last surprise
+    </button>
+
+</section>
+
+
+
+<!-- =================================
+     FINAL SCREEN
+================================= -->
+
+<section
+    id="finalScreen"
+    class="screen hidden"
+>
+
+    <div class="sparkles">
+        ✦ ✧ ✦ ✧ ✦
+    </div>
+
+
+    <div
+        class="gift"
+        id="gift"
+        onclick="openGift()"
+    >
+        🎁
+    </div>
+
+
+    <h1>
+        Bubuuu ♡
+    </h1>
+
+    <p>
+        tap the gift 🎀
+    </p>
+
+
+    <p
+        id="finalMessage"
+        class="finalMessage hidden"
+    >
+
+        You are officially another year older 😭🎀
+
+        <br><br>
+
+        But unfortunately...
+
+        <br>
+
+        you're still stuck with me. ♡
+
+        <br><br>
+
+        HAPPY BIRTHDAY BUBUUU 🌸✨
+
+        <br><br>
+
+        Here's to many more memories together! 🎀
+
+    </p>
+
+</section>
+
+
+
+<!-- =================================
+     JAVASCRIPT
+================================= -->
+
+<script>
+
+
+/* ================================
+   SCRATCH CARD
+================================ */
+
+const canvas =
+    document.getElementById(
+        "scratchCanvas"
+    );
+
+const ctx =
+    canvas.getContext("2d");
+
+
+function setupScratch() {
+
+    canvas.width =
+        canvas.offsetWidth;
+
+    canvas.height =
+        canvas.offsetHeight;
+
+
+    ctx.globalCompositeOperation =
+        "source-over";
+
+
+    ctx.fillStyle =
+        "#d985a3";
+
+    ctx.fillRect(
+        0,
+        0,
+        canvas.width,
+        canvas.height
+    );
+
+
+    ctx.fillStyle =
+        "#fff5f8";
+
+    ctx.font =
+        "bold 24px Arial";
+
+    ctx.textAlign =
+        "center";
+
+    ctx.fillText(
+        "✨ SCRATCH ME ✨",
+        canvas.width / 2,
+        canvas.height / 2
+    );
+
+}
+
+
+setupScratch();
+
+
+let scratching = false;
+
+let revealed = false;
+
+
+function scratch(x, y) {
+
+    ctx.globalCompositeOperation =
+        "destination-out";
+
+    ctx.beginPath();
+
+    ctx.arc(
+        x,
+        y,
+        32,
+        0,
+        Math.PI * 2
+    );
+
+    ctx.fill();
+
+}
+
+
+canvas.addEventListener(
+    "mousedown",
+    function(event) {
+
+        scratching = true;
+
+        scratch(
+            event.offsetX,
+            event.offsetY
+        );
+
+    }
+);
+
+
+canvas.addEventListener(
+    "mousemove",
+    function(event) {
+
+        if (scratching) {
+
+            scratch(
+                event.offsetX,
+                event.offsetY
+            );
+
+        }
+
+    }
+);
+
+
+canvas.addEventListener(
+    "mouseup",
+    function() {
+
+        scratching = false;
+
+        checkScratch();
+
+    }
+);
+
+
+canvas.addEventListener(
+    "mouseleave",
+    function() {
+
+        scratching = false;
+
+    }
+);
+
+
+/* TOUCH SCREEN */
+
+canvas.addEventListener(
+    "touchstart",
+    function(event) {
+
+        event.preventDefault();
+
+        scratching = true;
+
+        const rect =
+            canvas.getBoundingClientRect();
+
+        const touch =
+            event.touches[0];
+
+        scratch(
+            touch.clientX - rect.left,
+            touch.clientY - rect.top
+        );
+
+    }
+);
+
+
+canvas.addEventListener(
+    "touchmove",
+    function(event) {
+
+        event.preventDefault();
+
+        if (!scratching) return;
+
+        const rect =
+            canvas.getBoundingClientRect();
+
+        const touch =
+            event.touches[0];
+
+        scratch(
+            touch.clientX - rect.left,
+            touch.clientY - rect.top
+        );
+
+    }
+);
+
+
+canvas.addEventListener(
+    "touchend",
+    function() {
+
+        scratching = false;
+
+        checkScratch();
+
+    }
+);
+
+
+function checkScratch() {
+
+    if (revealed) return;
+
+
+    const data =
+        ctx.getImageData(
+            0,
+            0,
+            canvas.width,
+            canvas.height
+        ).data;
+
+
+    let erased = 0;
+
+
+    for (
+        let i = 3;
+        i < data.length;
+        i += 4
+    ) {
+
+        if (data[i] === 0) {
+
+            erased++;
+
+        }
+
+    }
+
+
+    const percentage =
+        erased /
+        (data.length / 4);
+
+
+    if (percentage > .40) {
+
+        revealed = true;
+
+        createConfetti();
+
+        setTimeout(
+            showBirthday,
+            900
+        );
+
+    }
+
+}
+
+
+/* ================================
+   SCREEN CHANGES
+================================ */
+
+function hideAllScreens() {
+
+    document
+        .querySelectorAll(".screen")
+        .forEach(
+            screen =>
+                screen.classList.add("hidden")
+        );
+
+}
+
+
+function showBirthday() {
+
+    hideAllScreens();
+
+    document
+        .getElementById(
+            "birthdayScreen"
+        )
+        .classList.remove("hidden");
+
+}
+
+
+function showCake() {
+
+    hideAllScreens();
+
+    document
+        .getElementById(
+            "cakeScreen"
+        )
+        .classList.remove("hidden");
+
+}
+
+
+function blowCandles() {
+
+    document
+        .querySelectorAll(".flame")
+        .forEach(
+            flame => {
+
+                flame.style.display =
+                    "none";
+
+            }
+        );
+
+
+    createConfetti();
+
+
+    setTimeout(
+        function() {
+
+            hideAllScreens();
+
+            document
+                .getElementById(
+                    "memoryScreen"
+                )
+                .classList.remove("hidden");
+
+        },
+        1300
+    );
+
+}
+
+
+function showLetter() {
+
+    hideAllScreens();
+
+    document
+        .getElementById(
+            "letterScreen"
+        )
+        .classList.remove("hidden");
+
+}
+
+
+function showFinal() {
+
+    hideAllScreens();
+
+    document
+        .getElementById(
+            "finalScreen"
+        )
+        .classList.remove("hidden");
+
+}
+
+
+/* ================================
+   PHOTOS
+================================ */
+
+function savePhoto(event, id) {
+
+    const file =
+        event.target.files[0];
+
+    if (!file) return;
+
+
+    const reader =
+        new FileReader();
+
+
+    reader.onload =
+        function(e) {
+
+            const imageData =
+                e.target.result;
+
+
+            document
+                .getElementById(id)
+                .src =
+                imageData;
+
+
+            localStorage.setItem(
+                id,
+                imageData
+            );
+
+        };
+
+
+    reader.readAsDataURL(file);
+
+}
+
+
+/* LOAD PHOTOS */
+
+window.addEventListener(
+    "load",
+    function() {
+
+        const photoIds = [
+
+            "photo1",
+            "photo2",
+            "photo3",
+            "photo4"
+
+        ];
+
+
+        photoIds.forEach(
+            function(id) {
+
+                const saved =
+                    localStorage.getItem(id);
+
+
+                if (saved) {
+
+                    document
+                        .getElementById(id)
+                        .src =
+                        saved;
+
+                }
+
+            }
+        );
+
+    }
+);
+
+
+/* ================================
+   GIFT
+================================ */
+
+function openGift() {
+
+    const gift =
+        document.getElementById(
+            "gift"
+        );
+
+
+    gift.classList.add(
+        "opened"
+    );
+
+
+    createConfetti();
+
+
+    setTimeout(
+        function() {
+
+            document
+                .getElementById(
+                    "finalMessage"
+                )
+                .classList.remove(
+                    "hidden"
+                );
+
+        },
+        500
+    );
+
+}
+
+
+/* ================================
+   CONFETTI
+================================ */
+
+function createConfetti() {
+
+    const container =
+        document.createElement(
+            "div"
+        );
+
+
+    container.className =
+        "confetti";
+
+
+    const symbols = [
+
+        "🎀",
+        "✦",
+        "♡",
+        "✧",
+        "🌸",
+        "✨"
+
+    ];
+
+
+    for (
+        let i = 0;
+        i < 35;
+        i++
+    ) {
+
+        const piece =
+            document.createElement(
+                "div"
+            );
+
+
+        piece.className =
+            "confettiPiece";
+
+
+        piece.textContent =
+            symbols[
+                Math.floor(
+                    Math.random()
+                    * symbols.length
+                )
+            ];
+
+
+        piece.style.left =
+            Math.random()
+            * 100
+            + "%";
+
+
+        piece.style.animationDelay =
+            Math.random()
+            * 1.5
+            + "s";
+
+
+        piece.style.animationDuration =
+            2
+            + Math.random() * 2
+            + "s";
+
+
+        container.appendChild(
+            piece
+        );
+
+    }
+
+
+    document.body.appendChild(
+        container
+    );
+
+
+    setTimeout(
+        function() {
+
+            container.remove();
+
+        },
+        5000
+    );
+
+}
+
+</script>
+
+</body>
+</html>
